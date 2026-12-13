@@ -31,6 +31,7 @@ function addBook(title, author, status):
         book = createBook(title, author, status)
         bookTracker[status].add(book)
         return "Book added to " + status
+```
 ## 5. Тестування
 
 1. Додати книгу «Кобзар» (автор: Т. Шевченко) зі статусом «Читаю» → книга з’являється у списку «Читаю».
